@@ -1,1 +1,0 @@
-###, ###, ### # THE BERLIN AREA MAP? [EXAMPLE OF A STREET SIGN]
